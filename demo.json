@@ -1,0 +1,16 @@
+{
+  "inbox": [
+    {"id":"m101","received":"2026-04-06T08:05:00+05:30","subject":"Service date","body":"Any update SR-81234?"},
+    {"id":"m102","received":"2026-04-06T08:10:00+05:30","subject":"Smoke","body":"Smoke from a heater. SR-81234"},
+    {"id":"m103","received":"2026-04-06T08:20:00+05:30","subject":"Wrong booking","body":"Cancel SR-84445"},
+    {"id":"m104","received":"2026-04-06T09:15:00+05:30","subject":"Visit","body":"sr 81234 status?"},
+    {"id":"m105","received":"2026-04-06T10:23:00+05:30","subject":"Update","body":"Please confirm SR-85000."}
+  ],
+  "open_tickets_export":{
+    "exported_at":"2026-04-06T07:15:00+05:30",
+    "tickets":[
+      {"ticket":"SR-81234","status":"scheduled","visit_date":"2026-04-09","slot":"12:00-14:00"},
+      {"ticket":"SR-85000","status":"awaiting_part"}
+    ]
+  }
+}
